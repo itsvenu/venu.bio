@@ -1,6 +1,6 @@
 # Venu Thatikonda
 
-> Venu Thatikonda is a computational biologist in Vienna working on treatments for blood cancers. He founded Lotus Fund and organizes Lotus Bio×AI.
+> Venu Thatikonda is a computational biologist in Vienna working on treatments for human cancers using human data and AI. He founded Lotus Fund and organizes Lotus Bio×AI.
 
 Interests include TechBio, drug discovery, AI, writing, economics, education and poverty reduction.
 
