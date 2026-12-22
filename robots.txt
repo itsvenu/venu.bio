@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://venu.bio/sitemap.xml
